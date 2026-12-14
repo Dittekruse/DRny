@@ -1,0 +1,319 @@
+/* ======================================================
+   DRTV – DESIGNFUNDAMENT
+====================================================== */
+
+.dtv-page {
+  background: #ffffff;
+  color: #222222;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  padding-bottom: 60px;
+}
+
+.dtv-page button {
+  font-family: inherit;
+}
+
+.dtv-section {
+  padding: 28px 4%;
+}
+
+.dtv-section h2 {
+  font-size: 23px;
+  font-weight: 800;
+  margin: 0 0 25px;
+}
+
+.dtv-section h1 {
+  font-size: 36px;
+}
+
+/* ======================================================
+   DRTV – KANALER
+====================================================== */
+
+.dtv-channel-row {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.dtv-channel {
+  flex: 0 0 160px;
+  background: none;
+  border: none;
+  padding: 0;
+  text-align: left;
+  text-decoration: none;
+  color: inherit;
+}
+
+.dtv-channel-image {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+  font-weight: 900;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.dtv-channel strong {
+  font-size: 19px;
+}
+
+/* ======================================================
+   DRTV – KATEGORIER
+====================================================== */
+
+.dtv-category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 18px;
+  row-gap: 48px;
+}
+
+.dtv-category {
+  background: transparent;
+  border: none;
+  padding: 0;
+  text-align: left;
+}
+
+.dtv-category-image {
+  aspect-ratio: 1;
+  background: #f0edec;
+  color: #430b29;
+  display: grid;
+  place-items: center;
+  font-size: clamp(45px, 7vw, 110px);
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.dtv-category strong {
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+.dtv-category:hover .dtv-category-image {
+  background: #e8e1e3;
+}
+
+/* ======================================================
+   DRTV – PROGRAMRÆKKER
+====================================================== */
+
+.dtv-program-row {
+  display: flex;
+  overflow-x: auto;
+  gap: 16px;
+  scrollbar-width: none;
+}
+
+.dtv-program {
+  flex: 0 0 290px;
+}
+
+.dtv-program-image {
+  position: relative;
+}
+
+.dtv-program-image > button:first-child {
+  width: 100%;
+  border: none;
+  padding: 0;
+  background: none;
+}
+
+.dtv-program-image img {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  object-fit: cover;
+}
+
+.dtv-program-title {
+  border: none;
+  background: transparent;
+  text-align: left;
+  padding: 0;
+  font-size: 21px;
+  font-weight: 700;
+  margin: 12px 0 5px;
+}
+
+.dtv-program p {
+  color: #777777;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.dtv-save {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #ffffff;
+  color: #430b29;
+  border: none;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  font-size: 23px;
+}
+
+/* ======================================================
+   DRTV – FORSIDE
+====================================================== */
+
+.dtv-hero {
+  height: 480px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dtv-hero > img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.dtv-hero-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 50px 5%;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.85),
+    transparent
+  );
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.dtv-hero-overlay h1 {
+  max-width: 650px;
+  font-size: clamp(30px, 5vw, 55px);
+  margin: 15px 0;
+}
+
+.dtv-hero-overlay p {
+  max-width: 450px;
+}
+
+.dtv-hero-overlay button {
+  background: white;
+  color: black;
+  border: none;
+  padding: 15px 25px;
+  font-weight: 700;
+}
+
+.dtv-back {
+  background: none;
+  border: none;
+  padding: 10px 0;
+}
+
+.dtv-live-channel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #dddddd;
+  padding: 25px 0;
+}
+
+.dtv-live-channel a {
+  color: #430b29;
+}
+
+/* ======================================================
+   DRTV – MOBIL
+====================================================== */
+
+@media (max-width: 700px) {
+  .dtv-category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 10px;
+  }
+
+  .dtv-category-image {
+    font-size: 65px;
+  }
+
+  .dtv-category strong {
+    font-size: 17px;
+  }
+
+  .dtv-channel {
+    flex-basis: 110px;
+  }
+
+  .dtv-program {
+    flex-basis: 75%;
+  }
+
+  .dtv-hero {
+    height: 430px;
+  }
+
+  .dtv-section h2 {
+    font-size: 20px;
+  }
+}
+/* ======================================================
+   DRTV – RETTELSE AF KANALLOGOERNES STØRRELSE
+====================================================== */
+
+.dtv-page .dtv-channel-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 10px 0 20px;
+}
+
+.dtv-page .dtv-channel {
+  flex: 0 0 120px;
+  width: 120px;
+  min-width: 120px;
+  max-width: 120px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  text-decoration: none;
+  color: #000;
+}
+
+.dtv-page .dtv-channel-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 120px;
+  height: 120px;
+  min-height: 0;
+  aspect-ratio: 1 / 1;
+  background: transparent !important;
+  overflow: hidden;
+}
+
+.dtv-page .dtv-channel-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.dtv-page .dtv-channel strong {
+  font-size: 16px;
+  margin-top: 10px;
+  text-align: center;
+}
+.dtv-category-image img {width:100%;height:100%;object-fit:contain;}
+.dtv-program {flex-basis:clamp(170px,25vw,290px);min-width:0;}
+.dtv-channel-row,.dtv-program-row {max-width:100%;}
+.dtv-hero {background:#190b10;}

@@ -1,0 +1,221 @@
+/* ======================================================
+   DR NYHEDER – DESIGNFUNDAMENT
+====================================================== */
+
+.dnews-page {
+  background: #ffffff;
+  color: #191919;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+.dnews-section {
+  padding: 25px 4%;
+}
+
+.dnews-section h1 {
+  font-size: 38px;
+}
+
+.dnews-section > h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+/* ======================================================
+   DR NYHEDER – SENESTE NYT
+====================================================== */
+
+.dnews-breaking {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 18px 4%;
+  border-bottom: 1px solid #dddddd;
+}
+
+.dnews-breaking strong {
+  color: #d90026;
+  white-space: nowrap;
+}
+
+.dnews-breaking span {
+  font-size: 14px;
+}
+
+/* ======================================================
+   DR NYHEDER – NYHEDSKORT
+====================================================== */
+
+.dnews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.dnews-card {
+  border-bottom: 1px solid #dddddd;
+  padding-bottom: 20px;
+  margin-bottom: 25px;
+}
+
+.dnews-card-main {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 0;
+  text-align: left;
+}
+
+.dnews-card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.dnews-section > .dnews-card img {
+  max-height: 480px;
+}
+
+.dnews-category-label {
+  display: block;
+  color: #b60025;
+  font-size: 13px;
+  font-weight: 700;
+  margin-top: 15px;
+}
+
+.dnews-card h2 {
+  font-size: clamp(22px, 2.5vw, 34px);
+  line-height: 1.2;
+  margin: 10px 0;
+}
+
+.dnews-card p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555555;
+}
+
+.dnews-save {
+  background: none;
+  border: none;
+  padding: 5px 0;
+  color: #b60025;
+  font-weight: 700;
+}
+
+/* ======================================================
+   DR NYHEDER – SEKTIONER
+====================================================== */
+
+.dnews-category-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.dnews-category {
+  border: none;
+  background: none;
+  padding: 0;
+}
+
+.dnews-category-icon {
+  aspect-ratio: 1;
+  background: #f3efe3;
+  display: grid;
+  place-items: center;
+  color: #222222;
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.dnews-category strong {
+  font-size: 14px;
+}
+
+.dnews-category:hover .dnews-category-icon {
+  background: #e9e3d5;
+}
+
+/* ======================================================
+   DR NYHEDER – NYHEDSFEED OG VIDEO
+====================================================== */
+
+.dnews-latest-item {
+  width: 100%;
+  background: white;
+  border: none;
+  border-bottom: 1px solid #dddddd;
+  padding: 25px 0;
+  text-align: left;
+}
+
+.dnews-latest-item span {
+  color: #b60025;
+  font-size: 13px;
+}
+
+.dnews-latest-item strong {
+  display: block;
+  font-size: 23px;
+  margin-top: 10px;
+}
+
+.dnews-video-navigation {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.dnews-video-navigation button {
+  background: #eeeeee;
+  border: none;
+  padding: 12px 18px;
+}
+
+.dnews-video-navigation button.active {
+  background: #222222;
+  color: white;
+}
+
+.dnews-back {
+  border: none;
+  background: none;
+  padding: 10px 0;
+}
+
+/* ======================================================
+   DR NYHEDER – MOBIL
+====================================================== */
+
+@media (max-width: 700px) {
+  .dnews-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dnews-category-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px 10px;
+  }
+
+  .dnews-category-icon {
+    font-size: 30px;
+  }
+
+  .dnews-category strong {
+    font-size: 12px;
+  }
+
+  .dnews-video-navigation {
+    overflow-x: auto;
+  }
+
+  .dnews-video-navigation button {
+    white-space: nowrap;
+  }
+}
+.dnews-category-icon img {width:100%;height:100%;object-fit:contain;}

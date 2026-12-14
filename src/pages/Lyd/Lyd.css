@@ -1,0 +1,262 @@
+/* ======================================================
+   DR LYD – DESIGNFUNDAMENT
+====================================================== */
+
+.dlyd-page {
+  background: white;
+  color: #191919;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+.dlyd-section {
+  padding: 25px 4%;
+}
+
+.dlyd-section h1 {
+  font-size: 38px;
+  font-weight: 800;
+  margin: 15px 0 25px;
+}
+
+.dlyd-section h2 {
+  font-size: 24px;
+  font-weight: 800;
+  margin: 0 0 22px;
+}
+
+/* ======================================================
+   DR LYD – SØGNING OG KATEGORIER
+====================================================== */
+
+.dlyd-search {
+  width: 100%;
+  padding: 17px 22px;
+  background: #f3f1f0;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.dlyd-category-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.dlyd-category {
+  padding: 15px 21px;
+  border: none;
+  background: #490a18;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.dlyd-category:hover,
+.dlyd-category.active {
+  background: #ed002b;
+}
+
+/* ======================================================
+   DR LYD – PODCASTKORT
+====================================================== */
+
+.dlyd-podcast-row {
+  display: flex;
+  overflow-x: auto;
+  gap: 18px;
+  scrollbar-width: none;
+}
+
+.dlyd-podcast {
+  flex: 0 0 200px;
+}
+
+.dlyd-podcast > button:first-child {
+  background: transparent;
+  border: none;
+  text-align: left;
+  padding: 0;
+  width: 100%;
+}
+
+.dlyd-podcast img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.dlyd-podcast strong {
+  display: block;
+  font-size: 18px;
+  margin-top: 12px;
+}
+
+.dlyd-podcast span {
+  display: block;
+  color: #777777;
+  margin-top: 6px;
+}
+
+.dlyd-save {
+  border: none;
+  background: transparent;
+  color: #790a2c;
+  font-weight: 700;
+  padding: 10px 0;
+}
+
+/* ======================================================
+   DR LYD – TOPLISTE
+====================================================== */
+
+.dlyd-toplist-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  background: white;
+  border: none;
+  border-bottom: 1px solid #eeeeee;
+  padding: 15px 0;
+  text-align: left;
+}
+
+.dlyd-toplist-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+.dlyd-ranking {
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.dlyd-toplist-item strong {
+  display: block;
+  font-size: 19px;
+  margin-top: 6px;
+}
+
+.dlyd-toplist-item small {
+  color: #777777;
+}
+
+.dlyd-play {
+  margin-left: auto;
+  color: #790a2c;
+  font-size: 23px;
+}
+
+/* ======================================================
+   DR LYD – RADIO
+====================================================== */
+
+.dlyd-radio-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 45px;
+}
+
+.dlyd-radio-channel {
+  aspect-ratio: 1;
+  background: #490a18;
+  color: white;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.dlyd-radio-channel strong {
+  font-size: 32px;
+}
+
+/* ======================================================
+   DR LYD – MOBIL
+====================================================== */
+
+@media (max-width: 700px) {
+  .dlyd-podcast {
+    flex-basis: 145px;
+  }
+
+  .dlyd-radio-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dlyd-category {
+    font-size: 13px;
+    padding: 13px 15px;
+  }
+
+  .dlyd-toplist-item {
+    gap: 12px;
+  }
+
+  .dlyd-toplist-item img {
+    width: 65px;
+    height: 65px;
+  }
+}
+/* ======================================================
+   DR LYD – RETTELSE AF RADIOKANALERNES STØRRELSE
+====================================================== */
+
+.dlyd-page .dlyd-radio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 140px));
+  justify-content: start;
+  gap: 20px;
+  width: 100%;
+}
+
+.dlyd-page .dlyd-radio-channel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-width: 0;
+  max-width: 140px;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: auto;
+  padding: 0;
+  gap: 8px;
+  background: transparent;
+  color: #000;
+  border: none;
+  text-decoration: none;
+}
+
+.dlyd-page .dlyd-radio-channel img {
+  display: block;
+  width: 110px;
+  height: 110px;
+  max-width: 100%;
+  max-height: 110px;
+  object-fit: contain;
+}
+
+.dlyd-page .dlyd-radio-channel strong {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.dlyd-page .dlyd-radio-channel span {
+  font-size: 14px;
+  color: #490012;
+}
+.dlyd-page .dlyd-radio-grid {grid-template-columns:repeat(auto-fit,minmax(85px,120px));gap:16px;}
+.dlyd-page .dlyd-radio-channel img {width:90px;height:90px;object-fit:contain;}
+.dlyd-page .dlyd-radio-channel {max-width:120px;}
+.dlyd-toplist-item {min-width:0;}
+.dlyd-toplist-item img {flex-shrink:0;}
